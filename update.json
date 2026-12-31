@@ -1,0 +1,10 @@
+{
+  "maintenance": false,
+  "message": "App is currently under maintenance. Please try again later.",
+  "versionCode": 14,
+  "versionName": "3.4",
+  "apkUrl": "http://harislowcheats.atwebpages.com/app-release.apk",
+  "changelog": "• Self-host server support\n• Same-version updates supported\n• Stability improvements",
+  "force": false,
+  "sha256": "93f44fca92b03aa8b67dd7c6b8caf3f67dd2eff186646115356a07b63bb13f61"
+}
