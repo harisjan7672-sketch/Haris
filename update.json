@@ -3,8 +3,8 @@
   "message": "App is currently under maintenance. Please try again later.",
   "versionCode": 14,
   "versionName": "3.4",
-  "apkUrl": "http://harislowcheats.atwebpages.com/app-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/harisjan7672-sketch/Haris/main/app-release.apk",
   "changelog": "• Self-host server support\n• Same-version updates supported\n• Stability improvements",
   "force": false,
-  "sha256": "93f44fca92b03aa8b67dd7c6b8caf3f67dd2eff186646115356a07b63bb13f61"
+  "sha256": "ef7ba600828437194252b6d7dc448b67b46b5a8bb868e58762b3203bc74e3eeb"
 }
