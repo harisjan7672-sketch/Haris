@@ -1,9 +1,0 @@
-{
-  "version": 14,
-  "versionName": "1.0.14",
-  "url": "https://raw.githubusercontent.com/harisjan7672-sketch/Haris/main/rt_engine.so",
-  "sha256": "80455FD6A8BACD5AA3E4894338B1CFD934440C38C1E93DF8CE6642AE66F8AC8F",
-  "size": 3947232,
-  "changelog": "• Runtime library update\n• Bug fixes and stability",
-  "force": false
-}
