@@ -1,0 +1,10 @@
+{
+    "maintenance": false,
+    "message": "App is currently under maintenance. Please try again later.",
+    "versionCode": 20,
+    "versionName": "3.10",
+    "apkUrl": "https://raw.githubusercontent.com/harisjan7672-sketch/Haris/main/app-release.apk",
+    "changelog": "\u2022 Self-host server support\n\u2022 Same-version updates supported\n\u2022 Stability improvements",
+    "force": false,
+    "sha256": "AEDA4E4DE766396E569AB305E9F89B9F876C72DE03D902ACD670CBC439D63762"
+}
