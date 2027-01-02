@@ -1,0 +1,10 @@
+{
+    "maintenance": false,
+    "message": "App is currently under maintenance. Please try again later.",
+    "versionCode": 19,
+    "versionName": "3.9",
+    "apkUrl": "https://raw.githubusercontent.com/harisjan7672-sketch/Haris/main/app-release.apk",
+    "changelog": "\u2022 Self-host server support\n\u2022 Same-version updates supported\n\u2022 Stability improvements",
+    "force": false,
+    "sha256": "00D7EBC4E99FFFDC846BAC13A4FAB43C5D0B151763F5398E942A4C2B4A200E0E"
+}
